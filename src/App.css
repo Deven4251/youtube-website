@@ -1,0 +1,392 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    background: #0f1115;
+    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#projects,
+#learning-paths,
+#tutorials,
+#resources,
+#contact {
+    scroll-margin-top: 75px;
+}
+
+.og-hero {
+    min-height: 540px;
+    max-width: 1450px;
+    margin: auto;
+    padding: 65px 7%;
+
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+
+}
+
+.og-hero-content {
+    max-width: 680px;
+}
+
+.og-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+
+    color: #fb923c;
+    background: rgba(249, 115, 22, 0.08);
+    border: 1px solid rgba(249, 115, 22, 0.2);
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.og-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #f97316;
+    box-shadow: 0 0 10px #f97316;
+}
+
+.og-hero h1 {
+    margin-top: 28px;
+    font-size: clamp(38px, 5vw, 66px);
+    line-height: 1.12;
+    font-weight: 850;
+    letter-spacing: -2.5px;
+}
+
+.og-hero h1 span {
+    color: #fb923c;
+}
+
+.og-hero-content > p {
+    max-width: 540px;
+    margin-top: 24px;
+    color: #a5aab4;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.og-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+.og-primary-btn,
+.og-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 22px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.og-primary-btn {
+    color: #111318;
+    background: #f97316;
+}
+
+.og-primary-btn:hover {
+    background: #fb923c;
+    transform: translateY(-3px);
+}
+
+.og-secondary-btn {
+    color: #ffffff;
+    border: 1px solid #353942;
+    background: #191c22;
+}
+
+.og-secondary-btn:hover {
+    border-color: #f97316;
+    color: #fb923c;
+}
+
+.og-hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.og-hero-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.og-hero-stats strong {
+    color: #fb923c;
+    font-size: 22px;
+}
+
+.og-hero-stats span {
+    color: #858b98;
+    font-size: 12px;
+}
+
+/* CODE CARD */
+
+.og-code-card {
+    width: 100%;
+    max-width: 480px;
+    justify-self: center;
+
+    background: #171a21;
+    border: 1px solid #30343d;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+    transform: rotate(1deg);
+}
+
+.og-code-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 20px;
+    background: #20232b;
+    border-bottom: 1px solid #30343d;
+
+    color: #a5aab4;
+    font-size: 12px;
+}
+
+.og-window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.og-window-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #f97316;
+}
+
+.og-window-dots span:nth-child(2) {
+    background: #facc15;
+}
+
+.og-window-dots span:nth-child(3) {
+    background: #22c55e;
+}
+
+.og-code-body {
+    padding: 35px 25px;
+    min-height: 250px;
+
+    font-family: "Cascadia Code", Consolas, monospace;
+    font-size: 14px;
+    line-height: 2;
+    color: #e2e8f0;
+    overflow-x: auto;
+}
+
+.code-indent {
+    padding-left: 25px;
+}
+
+.code-purple {
+    color: #c084fc;
+}
+
+.code-yellow {
+    color: #facc15;
+}
+
+.code-orange {
+    color: #fb923c;
+}
+
+.code-green {
+    color: #86efac;
+}
+
+.code-comment {
+    color: #717987;
+}
+
+.og-code-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+
+    background: #20232b;
+    color: #858b98;
+    font-size: 11px;
+}
+
+/* CONTENT SECTIONS */
+
+section {
+    margin: 0;
+}
+
+.og-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 2% 50px;
+    border-top: 1px solid #252932;
+}
+
+.og-section > span {
+    color: #fb923c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.og-section h2 {
+    margin-top: 10px;
+    font-size: clamp(27px, 4vw, 40px);
+}
+
+.og-section p {
+    margin-top: 10px;
+    color: #a5aab4;
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .og-hero {
+        grid-template-columns: 1fr;
+        padding-top: 75px;
+        gap: 55px;
+    }
+
+    .og-code-card {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 500px) {
+    .og-hero {
+        padding: 65px 6%;
+    }
+
+    .og-hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .og-hero-stats {
+        gap: 22px;
+    }
+
+    .og-hero-buttons {
+        flex-direction: column;
+    }
+
+    .og-primary-btn,
+    .og-secondary-btn {
+        width: 100%;
+    }
+
+    .og-code-body {
+        padding: 25px 17px;
+        font-size: 12px;
+    }
+
+    .og-section {
+        padding: 65px 2%;
+    }
+}
+
+
+
+/* ==========================================
+   GLOBAL PAGE LAYOUT - NO OVERLAPPING
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Every section stays in normal document flow */
+
+#root section {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    float: none;
+}
+
+/* Prevent horizontal overflow */
+
+#root section > * {
+    max-width: 100%;
+}
+
+/* Anchor navigation */
+
+#projects,
+#tutorials,
+#resources,
+#contact,
+#learning-paths {
+    scroll-margin-top: 85px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 75px;
+    }
+
+    #projects,
+    #tutorials,
+    #resources,
+    #contact,
+    #learning-paths {
+        scroll-margin-top: 75px;
+    }
+}

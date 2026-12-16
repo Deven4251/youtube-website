@@ -1,0 +1,370 @@
+
+.projects-section {
+  padding: 110px 7%;
+  background: #111216;
+  color: #f5f5f5;
+}
+
+.projects-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.projects-heading {
+  max-width: 700px;
+  margin-bottom: 45px;
+}
+
+.projects-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #ff824d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.projects-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff7138;
+  box-shadow: 0 0 12px #ff7138;
+}
+
+.projects-heading h2 {
+  margin-bottom: 18px;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+}
+
+.projects-heading h2 span {
+  color: #ff7138;
+}
+
+.projects-heading p {
+  color: #999aa3;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Filters */
+
+.projects-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.projects-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-filter {
+  padding: 10px 17px;
+  border: 1px solid #303139;
+  border-radius: 7px;
+  background: transparent;
+  color: #a8a9b1;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.project-filter:hover,
+.project-filter.active {
+  border-color: #ff7138;
+  background: #ff7138;
+  color: #111216;
+}
+
+.projects-count {
+  color: #777984;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* Grid */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Card */
+
+.project-card {
+  overflow: hidden;
+  border: 1px solid #292a32;
+  border-radius: 14px;
+  background: #191a20;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  border-color: #ff7138;
+}
+
+/* Visual */
+
+.project-card-visual {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 190px;
+  padding: 18px;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 113, 56, 0.19),
+      transparent 55%
+    ),
+    linear-gradient(135deg, #29232b, #15161c);
+}
+
+.project-visual-top,
+.project-visual-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #b7a8a3;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.project-visual-bottom span:first-child {
+  color: #ff824d;
+}
+
+.project-main-icon {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  border: 1px solid rgba(255, 113, 56, 0.4);
+  border-radius: 18px;
+  background: rgba(255, 113, 56, 0.1);
+  color: #ff824d;
+  font-size: 35px;
+  font-weight: 800;
+}
+
+/* Content */
+
+.project-card-content {
+  padding: 21px;
+}
+
+.project-card-meta {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.project-card-meta span {
+  color: #ff824d;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.project-card-meta span + span {
+  padding-left: 10px;
+  border-left: 1px solid #414149;
+  color: #92939b;
+}
+
+.project-card-content h3 {
+  min-height: 52px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.project-card-content > p {
+  min-height: 75px;
+  margin-bottom: 20px;
+  color: #999aa3;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Technologies */
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-height: 45px;
+  margin-bottom: 20px;
+}
+
+.project-technologies span {
+  align-self: flex-start;
+  padding: 6px 9px;
+  border: 1px solid #35363e;
+  border-radius: 5px;
+  color: #b7b8c0;
+  font-size: 10px;
+}
+
+/* Actions */
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 42px;
+  padding-top: 15px;
+  border-top: 1px solid #303139;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-link.primary {
+  color: #ff824d;
+}
+
+.project-link.secondary {
+  color: #b7b8c0;
+}
+
+.project-link:hover {
+  color: #ffb08d;
+}
+
+.project-coming-soon {
+  color: #777984;
+  font-size: 11px;
+}
+
+/* Empty state */
+
+.projects-empty {
+  padding: 65px 20px;
+  border: 1px dashed #393a43;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.projects-empty > span {
+  color: #ff824d;
+  font-size: 35px;
+}
+
+.projects-empty h3 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+}
+
+.projects-empty p {
+  color: #92939b;
+  font-size: 13px;
+}
+
+/* Bottom CTA */
+
+.projects-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 60px;
+  padding: 30px;
+  border: 1px solid rgba(255, 113, 56, 0.3);
+  border-radius: 13px;
+  background: rgba(255, 113, 56, 0.06);
+}
+
+.projects-bottom-label {
+  color: #ff824d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.projects-bottom h3 {
+  margin: 9px 0;
+  font-size: 22px;
+}
+
+.projects-bottom p {
+  color: #999aa3;
+  font-size: 12px;
+}
+
+.projects-bottom-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 19px;
+  border-radius: 7px;
+  background: #ff7138;
+  color: #111216;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.projects-bottom-button:hover {
+  background: #ff966b;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-section {
+    padding: 75px 6%;
+  }
+
+  .projects-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 23px;
+  }
+}

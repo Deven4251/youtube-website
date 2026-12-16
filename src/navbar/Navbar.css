@@ -1,0 +1,310 @@
+
+/* ================================
+   THE OG DEV - NAVBAR
+================================ */
+
+.og-header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(15, 17, 21, 0.92);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.og-navbar {
+    width: 100%;
+    max-width: 1450px;
+    min-height: 82px;
+    padding: 0 6%;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* BRAND */
+
+.og-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.og-logo {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #ffb347, #f97316);
+    color: #111318;
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    box-shadow: 0 5px 20px rgba(249, 115, 22, 0.2);
+}
+
+.og-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.og-brand-name {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.og-brand-name strong {
+    color: #fb923c;
+    font-weight: 800;
+}
+
+.og-brand-tagline {
+    color: #858b98;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+
+.og-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.og-nav-links a {
+    position: relative;
+    color: #a5aab4;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: color 0.25s ease;
+}
+
+.og-nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 2px;
+
+    background: #f97316;
+    transition: width 0.25s ease;
+}
+
+.og-nav-links a:hover {
+    color: #ffffff;
+}
+
+.og-nav-links a:hover::after {
+    width: 100%;
+}
+
+/* YOUTUBE BUTTON */
+
+.og-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.og-youtube-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 18px;
+    border-radius: 9px;
+
+    background: #f97316;
+    color: #111318;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    transition: all 0.3s ease;
+}
+
+.og-youtube-btn:hover {
+    background: #fb923c;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 22px rgba(249, 115, 22, 0.25);
+}
+
+.og-play-icon {
+    font-size: 11px;
+}
+
+/* MOBILE MENU BUTTON */
+
+.og-menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #30343d;
+    border-radius: 9px;
+    background: #1b1e25;
+
+    cursor: pointer;
+}
+
+.og-menu-toggle span {
+    display: block;
+    width: 19px;
+    height: 2px;
+    margin: 5px auto;
+
+    background: #ffffff;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.og-menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.og-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.og-menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .og-navbar {
+        padding: 0 4%;
+        gap: 15px;
+    }
+
+    .og-nav-links {
+        gap: 19px;
+    }
+
+    .og-nav-links a {
+        font-size: 13px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .og-navbar {
+        min-height: 72px;
+    }
+
+    .og-menu-toggle {
+        display: block;
+    }
+
+    .og-nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 10px 5% 20px;
+
+        background: #111318;
+        border-bottom: 1px solid #30343d;
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+
+        transition: all 0.25s ease;
+    }
+
+    .og-nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .og-nav-links li {
+        width: 100%;
+    }
+
+    .og-nav-links a {
+        display: block;
+        padding: 15px 5px;
+        font-size: 15px;
+    }
+
+    .og-nav-links a::after {
+        display: none;
+    }
+
+    .og-nav-links a:hover {
+        color: #fb923c;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 420px) {
+    .og-navbar {
+        padding: 0 4%;
+    }
+
+    .og-logo {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+    .og-brand-name {
+        font-size: 14px;
+    }
+
+    .og-brand-tagline {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .og-nav-actions {
+        gap: 8px;
+    }
+
+    .og-youtube-btn {
+        padding: 10px;
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .og-menu-toggle {
+        width: 38px;
+        height: 38px;
+    }
+}
